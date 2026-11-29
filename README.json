@@ -1089,7 +1089,7 @@
             "open_issues": 190,
             "owner": "openai",
             "repo": "whisper",
-            "stars": 113651,
+            "stars": 113748,
             "topics": []
           },
           "first_seen": "2026-08-28T23:13:31.502Z"
@@ -1376,7 +1376,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T21:25:44.826Z",
+    "last_updated": "2026-11-29T21:28:32.726Z",
     "original_repository_info": {
       "archived": false,
       "description": "Russian speech technology links",
