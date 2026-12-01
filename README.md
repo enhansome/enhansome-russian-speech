@@ -14,7 +14,7 @@
 
 # Курсы
 
-* <https://github.com/markovka17/dla> ⭐ 781 | 🐛 5 | 🌐 Jupyter Notebook | 📅 2026-11-26
+* <https://github.com/markovka17/dla> ⭐ 782 | 🐛 5 | 🌐 Jupyter Notebook | 📅 2026-11-26
 * <https://github.com/yandexdataschool/speech_course> ⭐ 354 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2026-05-18
 * <https://github.com/severilov/DL-Audio-Course> ⭐ 95 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2025-10-07
 * <https://github.com/AntonOkhotnikov/ai-talent-hub-itmo-speech-course> ⭐ 21 | 🐛 1 | 🌐 Python | 📅 2026-04-16
@@ -55,6 +55,7 @@
 * <https://www.caito.de/2019/01/03/the-m-ailabs-speech-dataset/> - M-AILabs dataset (from Librivox)
 * <https://ruslan-corpus.github.io/>
 * <https://huggingface.co/bene-ges/tts_ru_hifigan_ruslan>
+* [Малёк Ванёк (Tiny Vanya)](https://huggingface.co/region23/tiny-vanya) — компактный локальный синтез русской и английской речи, ONNX и Core ML.
 * <https://github.com/RHVoice>
 * <https://huggingface.co/omogr/xtts-ru-ipa>
 
@@ -136,7 +137,7 @@
 
 Сравнение моделей [тут](https://alphacephei.com/nsh/2023/01/22/russian-models.html).
 
-* Whisper medium <https://github.com/openai/whisper> ⭐ 113,748 | 🐛 190 | 🌐 Python | 📅 2026-08-31
+* Whisper medium <https://github.com/openai/whisper> ⭐ 113,869 | 🐛 194 | 🌐 Python | 📅 2026-08-31
 * Salute Citrinet <https://github.com/salute-developers/golos> ⭐ 150 | 🐛 7 | 🌐 Python | 📅 2025-05-21
 * Vosk Small <https://alphacephei.com/vosk/models/vosk-model-small-ru-0.22.zip>
 * Vosk Big 0.22 <https://alphacephei.com/vosk/models/vosk-model-ru-0.22.zip>
@@ -201,4 +202,4 @@
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
