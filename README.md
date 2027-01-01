@@ -14,9 +14,9 @@
 
 # Курсы
 
-* <https://github.com/markovka17/dla> ⭐ 782 | 🐛 5 | 🌐 Jupyter Notebook | 📅 2026-11-26
-* <https://github.com/yandexdataschool/speech_course> ⭐ 354 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2026-05-18
-* <https://github.com/severilov/DL-Audio-Course> ⭐ 95 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2025-10-07
+* <https://github.com/markovka17/dla> ⭐ 787 | 🐛 4 | 🌐 Jupyter Notebook | 📅 2026-12-10
+* <https://github.com/yandexdataschool/speech_course> ⭐ 357 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2026-05-18
+* <https://github.com/severilov/DL-Audio-Course> ⭐ 96 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2025-10-07
 * <https://github.com/AntonOkhotnikov/ai-talent-hub-itmo-speech-course> ⭐ 21 | 🐛 1 | 🌐 Python | 📅 2026-04-16
 * <https://huggingface.co/learn/audio-course/ru/chapter0/introduction> - поиграться со звуковыми моделями HF
 * <https://www.youtube.com/playlist?list=PLYG3WHDP5CWVRxLjXZbllqIQTWY_QjKmz> - Deep Learning for Audio
@@ -25,9 +25,9 @@
 
 * <https://github.com/snakers4/open_stt> ⚠️ Archived
 
-* <https://github.com/salute-developers/golos> ⭐ 150 | 🐛 7 | 🌐 Python | 📅 2025-05-21
+* <https://github.com/salute-developers/golos> ⭐ 149 | 🐛 7 | 🌐 Python | 📅 2025-05-21
 
-* <https://github.com/sovaai/sova-dataset> ⭐ 142 | 🐛 1 | 📅 2022-11-08
+* <https://github.com/sovaai/sova-dataset> ⭐ 144 | 🐛 1 | 📅 2022-11-08
 
 * <https://github.com/GeorgeFedoseev/DeepSpeech> ⭐ 83 | 🐛 2 | 🌐 C++ | 📅 2019-01-13
 
@@ -47,9 +47,9 @@
 
 # Синтез речи
 
-* <https://github.com/alphacep/vosk-tts> ⭐ 278 | 🐛 34 | 🌐 Python | 📅 2026-06-06
+* <https://github.com/alphacep/vosk-tts> ⭐ 279 | 🐛 33 | 🌐 Python | 📅 2026-06-06
 * <https://github.com/sovaai/sova-tts> ⭐ 163 | 🐛 10 | 🌐 Python | 📅 2023-04-27
-* <https://github.com/Tera2Space/TeraTTS> ⭐ 88 | 🐛 8 | 🌐 Python | 📅 2025-02-11
+* <https://github.com/Tera2Space/TeraTTS> ⭐ 90 | 🐛 8 | 🌐 Python | 📅 2025-02-11
 * <https://huggingface.co/datasets/ESpeech/ESpeech-podcasts/> - Espeech podcasts - 3200 hours
 * <https://huggingface.co/datasets/ESpeech/ESpeech-webinars2/> - Espeech webinars - 800 hours
 * <https://www.caito.de/2019/01/03/the-m-ailabs-speech-dataset/> - M-AILabs dataset (from Librivox)
@@ -76,14 +76,14 @@
 # Общая предобработка для синтеза
 
 * <https://github.com/snakers4/russian_stt_text_normalization> ⚠️ Archived
+* <https://github.com/Den4ikAI/runorm> ⭐ 67 | 🐛 0 | 🌐 Python | 📅 2026-12-27 - числа в текст, обработка английских слов, раскрытие сокращений
 * <https://github.com/sovaai/sova-tts-tps> ⭐ 54 | 🐛 1 | 🌐 Python | 📅 2021-04-09
-* <https://github.com/Den4ikAI/runorm> ⭐ 52 | 🐛 5 | 🌐 Python | 📅 2024-05-13 - числа в текст, обработка английских слов, раскрытие сокращений
-* <https://github.com/shigabeev/russian_tts_normalization> ⭐ 43 | 🐛 0 | 🌐 Python | 📅 2026-06-27
-* <https://github.com/NickZaitsev/ru-normalizr> ⭐ 32 | 🐛 0 | 🌐 Python | 📅 2026-11-21 - преобразователь на регулярных выражениях
-* <https://github.com/saarus72/text_normalization/tree/dev> ⭐ 28 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2024-01-25 - на основе Fred-T5
+* <https://github.com/shigabeev/russian_tts_normalization> ⭐ 44 | 🐛 0 | 🌐 Python | 📅 2026-12-21
+* <https://github.com/NickZaitsev/ru-normalizr> ⭐ 36 | 🐛 0 | 🌐 Python | 📅 2026-12-31 - преобразователь на регулярных выражениях
+* <https://github.com/saarus72/text_normalization/tree/dev> ⭐ 29 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2024-01-25 - на основе Fred-T5
 * <https://github.com/just-ai/multilingual-text-parser> ⭐ 8 | 🐛 0 | 🌐 Python | 📅 2025-05-30
 * <https://github.com/ppleskov/Text-Normalization-Challenge-Russian-Language> ⭐ 7 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2017-11-24 - один из победителей
-* <https://github.com/Balamoote/tts-scripts> ⭐ 4 | 🐛 0 | 🌐 Awk | 📅 2026-10-07 - куча скриптов awk и данных для озвучки книг
+* <https://github.com/Balamoote/tts-scripts> ⭐ 5 | 🐛 0 | 🌐 Awk | 📅 2026-10-07 - куча скриптов awk и данных для озвучки книг
 * <https://www.kaggle.com/competitions/text-normalization-challenge-russian-language/overview> - старое соревнование на Kaggle
 
 # Мультимодальные LLM
@@ -92,9 +92,9 @@
 
 # Расстановка ударений, фонетические словари и g2p
 
-* <https://github.com/Den4ikAI/ruaccent> ⭐ 234 | 🐛 0 | 🌐 Python | 📅 2026-11-23 - ёфикатор, ударение и разрешение омографов
+* <https://github.com/Den4ikAI/ruaccent> ⭐ 265 | 🐛 0 | 🌐 Python | 📅 2026-12-25 - ёфикатор, ударение и разрешение омографов
 * <https://github.com/nsu-ai/russian_g2p> ⭐ 141 | 🐛 11 | 🌐 Python | 📅 2022-06-19
-* <https://github.com/MashaPo/russtress> ⭐ 68 | 🐛 6 | 🌐 Python | 📅 2020-05-13
+* <https://github.com/MashaPo/russtress> ⭐ 69 | 🐛 6 | 🌐 Python | 📅 2020-05-13
 * <https://github.com/Desklop/StressRNN> ⭐ 48 | 🐛 6 | 🌐 Python | 📅 2024-08-07
 * <https://github.com/reynoldsnlp/udar> ⭐ 30 | 🐛 21 | 🌐 Python | 📅 2026-10-09
 * <https://github.com/einhornus/russian_accentuation> ⭐ 30 | 🐛 1 | 🌐 Python | 📅 2021-08-25
@@ -128,7 +128,7 @@
 
 # Распознавание эмоций
 
-* <https://github.com/salute-developers/golos/tree/master/dusha> ⭐ 150 | 🐛 7 | 🌐 Python | 📅 2025-05-21
+* <https://github.com/salute-developers/golos/tree/master/dusha> ⭐ 149 | 🐛 7 | 🌐 Python | 📅 2025-05-21
 * <https://github.com/aniemore/Aniemore> ⭐ 83 | 🐛 5 | 🌐 Python | 📅 2025-06-23
 * <https://huggingface.co/xbgoose/hubert-large-speech-emotion-recognition-russian-dusha-finetuned>
 * <https://huggingface.co/datasets/Aniemore/resd_annotated>
@@ -137,8 +137,8 @@
 
 Сравнение моделей [тут](https://alphacephei.com/nsh/2023/01/22/russian-models.html).
 
-* Whisper medium <https://github.com/openai/whisper> ⭐ 113,987 | 🐛 192 | 🌐 Python | 📅 2026-08-31
-* Salute Citrinet <https://github.com/salute-developers/golos> ⭐ 150 | 🐛 7 | 🌐 Python | 📅 2025-05-21
+* Whisper medium <https://github.com/openai/whisper> ⭐ 117,258 | 🐛 250 | 🌐 Python | 📅 2026-08-31
+* Salute Citrinet <https://github.com/salute-developers/golos> ⭐ 149 | 🐛 7 | 🌐 Python | 📅 2025-05-21
 * Vosk Small <https://alphacephei.com/vosk/models/vosk-model-small-ru-0.22.zip>
 * Vosk Big 0.22 <https://alphacephei.com/vosk/models/vosk-model-ru-0.22.zip>
 * Vosk Big 0.42 <https://alphacephei.com/vosk/models/vosk-model-ru-0.42.zip>
@@ -202,4 +202,4 @@
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-01._

@@ -15,11 +15,11 @@
             "id": 289688054,
             "language": "Jupyter Notebook",
             "license": "MIT",
-            "last_commit": "2026-11-26T21:09:33Z",
-            "open_issues": 5,
+            "last_commit": "2026-12-10T12:43:49Z",
+            "open_issues": 4,
             "owner": "markovka17",
             "repo": "dla",
-            "stars": 782,
+            "stars": 787,
             "topics": [
               "deep-learning",
               "keyword-spotting",
@@ -48,7 +48,7 @@
             "open_issues": 1,
             "owner": "yandexdataschool",
             "repo": "speech_course",
-            "stars": 354,
+            "stars": 357,
             "topics": [
               "asr",
               "dsp",
@@ -74,7 +74,7 @@
             "open_issues": 0,
             "owner": "severilov",
             "repo": "DL-Audio-Course",
-            "stars": 95,
+            "stars": 96,
             "topics": []
           },
           "first_seen": "2026-08-28T23:13:31.502Z"
@@ -122,7 +122,7 @@
             "open_issues": 3,
             "owner": "snakers4",
             "repo": "open_stt",
-            "stars": 822,
+            "stars": 823,
             "topics": [
               "asr",
               "automatic-speech-recognition",
@@ -150,7 +150,7 @@
             "open_issues": 7,
             "owner": "salute-developers",
             "repo": "golos",
-            "stars": 150,
+            "stars": 149,
             "topics": []
           },
           "first_seen": "2026-08-28T23:13:31.502Z"
@@ -171,7 +171,7 @@
             "open_issues": 1,
             "owner": "sovaai",
             "repo": "sova-dataset",
-            "stars": 142,
+            "stars": 144,
             "topics": [
               "audio",
               "audio-data",
@@ -236,10 +236,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-06-06T14:51:50Z",
-            "open_issues": 34,
+            "open_issues": 33,
             "owner": "alphacep",
             "repo": "vosk-tts",
-            "stars": 278,
+            "stars": 279,
             "topics": []
           },
           "first_seen": "2026-08-28T23:13:31.502Z"
@@ -281,7 +281,7 @@
             "open_issues": 8,
             "owner": "Tera2Space",
             "repo": "TeraTTS",
-            "stars": 88,
+            "stars": 90,
             "topics": []
           },
           "first_seen": "2026-08-28T23:13:31.502Z"
@@ -323,6 +323,27 @@
         },
         {
           "node_type": "item",
+          "title": "Den4ikAI/runorm",
+          "description": "числа в текст, обработка английских слов, раскрытие сокращений",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Простой нормализатор текстов перед синтезом речи",
+            "homepage": null,
+            "id": 796229794,
+            "language": "Python",
+            "license": "MIT",
+            "last_commit": "2026-12-27T12:44:52Z",
+            "open_issues": 0,
+            "owner": "Den4ikAI",
+            "repo": "runorm",
+            "stars": 67,
+            "topics": []
+          },
+          "first_seen": "2026-08-28T23:13:31.502Z"
+        },
+        {
+          "node_type": "item",
           "title": "sovaai/sova-tts-tps",
           "description": "sovaai/sova-tts-tps",
           "children": [],
@@ -347,27 +368,6 @@
         },
         {
           "node_type": "item",
-          "title": "Den4ikAI/runorm",
-          "description": "числа в текст, обработка английских слов, раскрытие сокращений",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Простой нормализатор текстов перед синтезом речи",
-            "homepage": null,
-            "id": 796229794,
-            "language": "Python",
-            "license": "Apache-2.0",
-            "last_commit": "2024-05-13T14:53:56Z",
-            "open_issues": 5,
-            "owner": "Den4ikAI",
-            "repo": "runorm",
-            "stars": 52,
-            "topics": []
-          },
-          "first_seen": "2026-08-28T23:13:31.502Z"
-        },
-        {
-          "node_type": "item",
           "title": "shigabeev/russian_tts_normalization",
           "description": "shigabeev/russian_tts_normalization",
           "children": [],
@@ -377,12 +377,12 @@
             "homepage": "https://pypi.org/project/rutextnorm/",
             "id": 715689809,
             "language": "Python",
-            "license": "MIT",
-            "last_commit": "2026-06-27T16:02:51Z",
+            "license": "NOASSERTION",
+            "last_commit": "2026-12-21T18:09:43Z",
             "open_issues": 0,
             "owner": "shigabeev",
             "repo": "russian_tts_normalization",
-            "stars": 43,
+            "stars": 44,
             "topics": [
               "computational-linguistics",
               "cyrillic",
@@ -416,11 +416,11 @@
             "id": 1180091626,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-21T09:20:38Z",
+            "last_commit": "2026-12-31T17:58:30Z",
             "open_issues": 0,
             "owner": "NickZaitsev",
             "repo": "ru-normalizr",
-            "stars": 32,
+            "stars": 36,
             "topics": [
               "language",
               "normalization",
@@ -448,7 +448,7 @@
             "open_issues": 0,
             "owner": "saarus72",
             "repo": "text_normalization",
-            "stars": 28,
+            "stars": 29,
             "topics": [
               "nlp",
               "t5",
@@ -515,7 +515,7 @@
             "open_issues": 0,
             "owner": "Balamoote",
             "repo": "tts-scripts",
-            "stars": 4,
+            "stars": 5,
             "topics": [
               "homography",
               "text-analysis",
@@ -542,11 +542,11 @@
             "id": 682409859,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-23T19:25:14Z",
+            "last_commit": "2026-12-25T15:07:45Z",
             "open_issues": 0,
             "owner": "Den4ikAI",
             "repo": "ruaccent",
-            "stars": 234,
+            "stars": 265,
             "topics": []
           },
           "first_seen": "2026-08-28T23:13:31.502Z"
@@ -592,7 +592,7 @@
             "open_issues": 6,
             "owner": "MashaPo",
             "repo": "russtress",
-            "stars": 68,
+            "stars": 69,
             "topics": []
           },
           "first_seen": "2026-08-28T23:13:31.502Z"
@@ -1029,7 +1029,7 @@
             "open_issues": 7,
             "owner": "salute-developers",
             "repo": "golos",
-            "stars": 150,
+            "stars": 149,
             "topics": []
           },
           "first_seen": "2026-08-28T23:13:31.502Z"
@@ -1086,10 +1086,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-08-31T17:19:19Z",
-            "open_issues": 192,
+            "open_issues": 250,
             "owner": "openai",
             "repo": "whisper",
-            "stars": 113987,
+            "stars": 117258,
             "topics": []
           },
           "first_seen": "2026-08-28T23:13:31.502Z"
@@ -1110,7 +1110,7 @@
             "open_issues": 7,
             "owner": "salute-developers",
             "repo": "golos",
-            "stars": 150,
+            "stars": 149,
             "topics": []
           },
           "first_seen": "2026-08-28T23:13:31.502Z"
@@ -1376,7 +1376,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T11:59:57.542Z",
+    "last_updated": "2027-01-01T21:03:56.602Z",
     "original_repository_info": {
       "archived": false,
       "description": "Russian speech technology links",
@@ -1385,10 +1385,10 @@
       "language": null,
       "license": "Apache-2.0",
       "last_commit": "2026-11-30T07:27:10Z",
-      "open_issues": 4,
+      "open_issues": 7,
       "owner": "alphacep",
       "repo": "awesome-russian-speech",
-      "stars": 418,
+      "stars": 420,
       "topics": [
         "asr",
         "awesome-list",
